@@ -72,6 +72,6 @@ gem "letter_opener", "~> 1.10", group: :development
 
 gem "bcrypt", "~> 3.1"
 
-gem "icalendar", "~> 2.13"
+gem "icalendar", "~> 2.14"
 gem "icalendar-recurrence", "~> 1.2"
 gem "rqrcode", "~> 3.2"
